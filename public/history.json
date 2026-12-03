@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "metadata": {
-    "data_date": "2026-11-02",
-    "updated_at": "2026-11-02T19:11:22+08:00",
-    "record_count": 16,
-    "consecutive_trading_days": 16,
+    "data_date": "2026-12-03",
+    "updated_at": "2026-12-03T20:39:06+08:00",
+    "record_count": 17,
+    "consecutive_trading_days": 1,
     "weights": {
       "strength": 0.3,
       "breadth": 0.25,
@@ -915,6 +915,63 @@
       "universe_count": null,
       "active_count": null,
       "turnover_yuan": null,
+      "turnover_mean20_yuan": null,
+      "turnover_ratio20": null,
+      "sh_ma20": null,
+      "sources": {
+        "spot": "sina",
+        "date_reference": "A"
+      },
+      "freshness": {
+        "index_date_verified": true,
+        "stock_date_verified": false,
+        "note": "股票接口仅含时分秒；使用当日日线和上证报价交叉核验，不能逐股证明报价日期"
+      },
+      "methodology_version": "1.0"
+    },
+    {
+      "date": "2026-12-03",
+      "updated_at": "2026-12-03T20:39:06+08:00",
+      "score": 5.793,
+      "level": "中性",
+      "subscores": {
+        "strength": -6.42,
+        "breadth": 30.8761,
+        "volume": null,
+        "position": 0.0
+      },
+      "score_complete": false,
+      "available_weight": 0.75,
+      "missing_reasons": {
+        "position": "前20个交易日的本地记录不足，按约定为0",
+        "volume": "缺少当日成交额、四指数方向或前20个交易日完整基准"
+      },
+      "sh_close": 3664.0214,
+      "index_changes": {
+        "sh000001": {
+          "name": "上证指数",
+          "pct_change": -0.102
+        },
+        "sz399001": {
+          "name": "深证成指",
+          "pct_change": -0.246
+        },
+        "sz399006": {
+          "name": "创业板指",
+          "pct_change": -0.797
+        },
+        "sh000300": {
+          "name": "沪深300",
+          "pct_change": -0.396
+        }
+      },
+      "index_median_pct": -0.321,
+      "up": 3533,
+      "down": 1866,
+      "flat": 176,
+      "universe_count": 5582,
+      "active_count": 5575,
+      "turnover_yuan": 1644039565868.0,
       "turnover_mean20_yuan": null,
       "turnover_ratio20": null,
       "sh_ma20": null,
